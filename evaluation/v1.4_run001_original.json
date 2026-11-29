@@ -1,0 +1,1054 @@
+{
+  "completion_marker": "END_OF_LEXAUDIT_REPORT",
+  "custodian_representations": [
+    {
+      "assessment": "The custodian states the AMD-01 amendment instrument was not furnished with the production, while the related council approval APR-06 was enclosed.",
+      "evidence_references": [
+        "PRR-MVP-01-L01"
+      ],
+      "human_review_required": true,
+      "representation": "“The council action for the Basin 7 additional work is enclosed. The clerk has not furnished a separate amendment instrument with this transmission.”",
+      "claim_evidence": [
+        {
+          "claim": "Custodian reports that the AMD-01 amendment instrument was not furnished in this transmission.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "3. The council action for the Basin 7 additional work is enclosed. The clerk has not furnished a separate amendment instrument with this transmission.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "assessment": "The custodian represents INV-11 is withheld in full due to bank routing information; a withholding entry is provided.",
+      "evidence_references": [
+        "PRR-MVP-01-L01",
+        "REC-PR-001"
+      ],
+      "human_review_required": true,
+      "representation": "“The emergency invoice is withheld in full because it contains bank routing information.”",
+      "claim_evidence": [
+        {
+          "claim": "Custodian states INV-11 is withheld in full due to bank routing information.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "5. The emergency invoice is withheld in full because it contains bank routing information.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Withholding register documents the reason and full-withhold disposition for INV-11.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Withhold entire invoice from electronic release. Reason entered: invoice contains bank routing information.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "assessment": "The custodian reports Public Works did not create a signed acceptance form for INV-11.",
+      "evidence_references": [
+        "PRR-MVP-01-L01"
+      ],
+      "human_review_required": true,
+      "representation": "“Public Works reports that no signed acceptance form was created for this invoice.”",
+      "claim_evidence": [
+        {
+          "claim": "Custodian represents no signed acceptance form was created for INV-11.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "Public Works reports that no signed acceptance form was created for this invoice.",
+          "support_type": "DIRECT"
+        }
+      ]
+    }
+  ],
+  "discrepancies": [
+    {
+      "calculation": "Contract main instrument shows Page 1 of 3 and Page 2 of 3 produced; Page 3 (typically execution/signature page) is absent from the production.",
+      "category": "CONTRACTUAL",
+      "description": "Missing executed signature page(s) of CON-01; the produced contract indicates three pages, but only Pages 1 and 2 are present. This prevents verification of execution.",
+      "evidence_references": [
+        "REC-012"
+      ],
+      "evidentiary_status": "DOCUMENTED_FACT",
+      "finding_id": "DISC-CON01-MISSING-SIG",
+      "human_review_required": true,
+      "significance": "Material to verify contract execution and enforceability.",
+      "claim_evidence": [
+        {
+          "claim": "CON-01 produced copy indicates Page 1 of 3.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "LexAudit | CON-01 | Synthetic municipal record Page 1 of 3",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "CON-01 produced copy indicates Page 2 of 3 but no Page 3 provided.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "LexAudit | CON-01 | Synthetic municipal record Page 2 of 3",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "calculation": "Council approval reflects $24,000 increase to CON-01, but the executed amendment AMD-01 is not produced.",
+      "category": "CONTRACTUAL",
+      "description": "Executed amendment AMD-01 not produced; execution status of the amendment is not documented in the production.",
+      "evidence_references": [
+        "REC-024",
+        "PRR-MVP-01-L01"
+      ],
+      "evidentiary_status": "DOCUMENTED_FACT",
+      "finding_id": "DISC-AMD01-NOT-PRODUCED",
+      "human_review_required": true,
+      "significance": "Prevents confirming the formal, executed change to contract ceiling.",
+      "claim_evidence": [
+        {
+          "claim": "Council approval APR-06 authorizes a $24,000 increase under AMD-01.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Amount authorized: $24,000.00 ... Amendment instrument AMD-01 is incorporated by reference; the original ceiling of $120,000.00 is increased to $144,000.00.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Custodian indicates the AMD-01 instrument was not furnished in the transmission.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "The council action for the Basin 7 additional work is enclosed. The clerk has not furnished a separate amendment instrument with this transmission.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "calculation": "Two ACH release confirmations each show $18,000 released for INV-09 (aggregate $36,000) against a single $18,000 invoice; bank settlement not verified.",
+      "category": "FINANCIAL",
+      "description": "Potential duplicate payment release for INV-09: two separate ACH releases documented for the same invoice and amount within the requested period.",
+      "evidence_references": [
+        "REC-051",
+        "REC-064",
+        "REC-069"
+      ],
+      "evidentiary_status": "DOCUMENTED_FACT",
+      "finding_id": "DISC-INV09-DUAL-RELEASE",
+      "human_review_required": true,
+      "significance": "May indicate duplicate release for a single invoice; requires verification of voids/reversals or bank settlement.",
+      "claim_evidence": [
+        {
+          "claim": "INV-09 total is $18,000.",
+          "source_document_id": "REC-051",
+          "source_excerpt": "TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "PAY-09 confirms an $18,000 ACH release referencing INV-09.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "PAY-14 confirms an $18,000 ACH release referencing INV-09.",
+          "source_document_id": "REC-069",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "calculation": "Email on September 10, 2025 requested holding payment for INV-11 pending acceptance; a payment release confirmation was issued September 12, 2025. Custodian also represents no signed acceptance form was created.",
+      "category": "CHRONOLOGICAL",
+      "description": "Sequencing anomaly: finance was asked to hold payment pending acceptance for INV-11, yet a release confirmation was issued two days later without any signed acceptance produced in the record.",
+      "evidence_references": [
+        "REC-088",
+        "REC-066",
+        "PRR-MVP-01-L01"
+      ],
+      "evidentiary_status": "DOCUMENTED_FACT",
+      "finding_id": "DISC-INV11-HOLD-THEN-RELEASE",
+      "human_review_required": true,
+      "significance": "May implicate internal control adherence; requires management explanation and review of exceptions/approvals.",
+      "claim_evidence": [
+        {
+          "claim": "On Sept 10, 2025, Finance was asked to hold INV-11 payment due to missing signed acceptance.",
+          "source_document_id": "REC-088",
+          "source_excerpt": "I have the invoice but cannot locate a signed inspection or acceptance record. Please hold the release until Public Works supplies the signed acceptance or advise how you want the exception handled.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "An ACH release confirmation for INV-11 was issued on Sept 12, 2025.",
+          "source_document_id": "REC-066",
+          "source_excerpt": "REC-066 / PAY-11 2025-09-12 ... INVOICE REFERENCE INV-11 ... STATUS Released ... TOTAL $64,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Custodian represents no signed acceptance form was created for INV-11.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "Public Works reports that no signed acceptance form was created for this invoice.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "calculation": "Council approval indicates additional work under AMD-01 began June 23, 2025; approval occurred July 14, 2025; the amendment instrument to be executed after the action. Elapsed 21 days from work commencement to approval.",
+      "category": "CHRONOLOGICAL",
+      "description": "Work under AMD-01 reportedly commenced before council approval and before execution of the amendment instrument.",
+      "evidence_references": [
+        "REC-024"
+      ],
+      "evidentiary_status": "DOCUMENTED_FACT",
+      "finding_id": "DISC-AMD01-WORK-BEFORE-APPROVAL",
+      "human_review_required": true,
+      "significance": "Potential procurement/contract administration risk; requires legal/administrative review of authorization sequencing.",
+      "claim_evidence": [
+        {
+          "claim": "APR-06 states additional work commenced June 23, 2025 and the amendment instrument to be executed following this action.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Additional work commenced June 23, 2025; the amendment instrument is to be executed following this action.",
+          "support_type": "DIRECT"
+        }
+      ]
+    }
+  ],
+  "document_inventory": [
+    {
+      "description": "Public Records Response letter closing the request and describing produced/withheld items.",
+      "document_date": "2026-10-20",
+      "document_id": "PRR-MVP-01-L01",
+      "document_type": "Response Letter",
+      "evidence_references": [],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "The response letter states INV-11 was withheld due to bank routing information and that no signed acceptance form was created.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "5. The emergency invoice is withheld in full because it contains bank routing information... Public Works reports that no signed acceptance form was created for this invoice.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "OTHER",
+          "identifier_value": "PRR-MVP-01-L01",
+          "source_excerpt": "Public Records Response\nOctober 20, 2026 | PRR-MVP-01-L01"
+        }
+      ]
+    },
+    {
+      "description": "Competitive procurement policy POL-01.",
+      "document_date": "2024-01-01",
+      "document_id": "REC-090",
+      "document_type": "Policy",
+      "evidence_references": [],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "POL-01 sets thresholds: below $10,000 document price reasonableness; $10,000 to < $50,000 three written quotations; at $50,000 or more, advertise and receive sealed bids.",
+          "source_document_id": "REC-090",
+          "source_excerpt": "Below $10,000, document price reasonableness. From $10,000 to less than $50,000, obtain three written quotations. At $50,000 or more, advertise and receive sealed bids.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "OTHER",
+          "identifier_value": "POL-01",
+          "source_excerpt": "Record reference REC-090 / POL-01"
+        }
+      ]
+    },
+    {
+      "description": "CON-01 Municipal Services Agreement (main instrument, Pages 1–2 of 3; signature page not present).",
+      "document_date": "2024-03-04",
+      "document_id": "REC-012",
+      "document_type": "Contract",
+      "evidence_references": [],
+      "responsiveness": "PARTIALLY_RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "Original contract ceiling stated as $120,000.00.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Total compensation under this original agreement shall not exceed $120,000.00.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Changes require a written amendment executed by the parties with approvals.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Changes to scope, price or term require a written amendment executed by the parties and supported by the applicable municipal approvals and funds certification.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "The produced copy indicates Page 1 of 3 and Page 2 of 3 only.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "LexAudit | CON-01 | Synthetic municipal record Page 1 of 3 ... Page 2 of 3",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-01",
+          "source_excerpt": "Municipal Services Agreement\nCON-01 | REC-012"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "Bracken Sluice Services LLC",
+          "source_excerpt": "Contracting parties: Town of Cypress Junction (Town) and Bracken Sluice Services LLC (Contractor)"
+        }
+      ]
+    },
+    {
+      "description": "CON-01 Exhibit A | Statement of Work (CON-01-SOW-A).",
+      "document_date": "2024-03-04",
+      "document_id": "REC-012-SOW",
+      "document_type": "Contract Exhibit",
+      "evidence_references": [
+        "REC-012"
+      ],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "SOW lists original compensation ceiling $120,000.00 and identifies acceptance deliverables (work tickets).",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Exhibit A | Statement of Work ... Original compensation ceiling: $120,000.00 ... Work tickets shall identify the assigned location, service date, activity performed and crew or equipment used.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-01-SOW-A",
+          "source_excerpt": "Exhibit A | Statement of Work\nCON-01-SOW-A | REC-012"
+        }
+      ]
+    },
+    {
+      "description": "Council Action Record APR-06 approving AMD-01 for Basin 7.",
+      "document_date": "2025-07-14",
+      "document_id": "REC-024",
+      "document_type": "Council Approval",
+      "evidence_references": [],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "APR-06 approves AMD-01 and increases the ceiling to $144,000.00.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Action: Approved ... Amount authorized: $24,000.00 ... original ceiling of $120,000.00 is increased to $144,000.00.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Work reportedly commenced June 23, 2025; amendment instrument to be executed after approval.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Additional work commenced June 23, 2025; the amendment instrument is to be executed following this action.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "AMENDMENT",
+          "identifier_value": "AMD-01",
+          "source_excerpt": "Subject: AMD-01 | Bracken Sluice Services LLC"
+        },
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-01",
+          "source_excerpt": "Procurement file: SOL-01 | CON-01"
+        }
+      ]
+    },
+    {
+      "description": "Fenmar Pumpworks LLC Invoice INV-09 (preventive maintenance).",
+      "document_date": "2025-05-12",
+      "document_id": "REC-051",
+      "document_type": "Invoice",
+      "evidence_references": [],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "INV-09 total $18,000.00; invoice number 03-2024/26-09; service date 2025-05-09; references CON-03/PO-09.",
+          "source_document_id": "REC-051",
+          "source_excerpt": "INVOICE NUMBER 03-2024/26-09 ... SERVICE DATE 2025-05-09 ... CONTRACT / PO CON-03 / PO-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "03-2024/26-09",
+          "source_excerpt": "INVOICE NUMBER 03-2024/26-09"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "Fenmar Pumpworks LLC",
+          "source_excerpt": "Fenmar Pumpworks LLC ... VENDOR ADDRESS 303 Fictional Pump Court, Cypress Junction, LA"
+        },
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-03",
+          "source_excerpt": "CONTRACT / PO CON-03 / PO-09"
+        },
+        {
+          "identifier_type": "PURCHASE_ORDER",
+          "identifier_value": "PO-09",
+          "source_excerpt": "CONTRACT / PO CON-03 / PO-09"
+        }
+      ]
+    },
+    {
+      "description": "ACH disbursement confirmation for INV-09 (first release).",
+      "document_date": "2025-05-23",
+      "document_id": "REC-064",
+      "document_type": "Payment Release Confirmation",
+      "evidence_references": [
+        "REC-051"
+      ],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "PAY-09 shows a released ACH payment of $18,000 referencing INV-09 and CON-03.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "REC-064 / PAY-09 2025-05-23 ... INVOICE REFERENCE INV-09 ... CONTRACT CON-03 ... STATUS Released ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "PAYMENT",
+          "identifier_value": "ACH-SYN-09",
+          "source_excerpt": "ACH TRACE ACH-SYN-09"
+        },
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "INV-09",
+          "source_excerpt": "INVOICE REFERENCE INV-09"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "VEN-03 (Fenmar Pumpworks LLC)",
+          "source_excerpt": "PAYEE Fenmar Pumpworks LLC\nVENDOR ID VEN-03"
+        }
+      ]
+    },
+    {
+      "description": "ACH disbursement confirmation for INV-09 (second release).",
+      "document_date": "2025-06-02",
+      "document_id": "REC-069",
+      "document_type": "Payment Release Confirmation",
+      "evidence_references": [
+        "REC-051",
+        "REC-064"
+      ],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "PAY-14 shows another released ACH payment of $18,000 referencing INV-09 and CON-03.",
+          "source_document_id": "REC-069",
+          "source_excerpt": "REC-069 / PAY-14 2025-06-02 ... INVOICE REFERENCE INV-09 ... CONTRACT CON-03 ... STATUS Released ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "PAYMENT",
+          "identifier_value": "ACH-SYN-14",
+          "source_excerpt": "ACH TRACE ACH-SYN-14"
+        },
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "INV-09",
+          "source_excerpt": "INVOICE REFERENCE INV-09"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "VEN-03 (Fenmar Pumpworks LLC)",
+          "source_excerpt": "PAYEE Fenmar Pumpworks LLC\nVENDOR ID VEN-03"
+        }
+      ]
+    },
+    {
+      "description": "ACH disbursement confirmation for INV-11 (emergency restoration).",
+      "document_date": "2025-09-12",
+      "document_id": "REC-066",
+      "document_type": "Payment Release Confirmation",
+      "evidence_references": [
+        "REC-PR-001",
+        "REC-088"
+      ],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "PAY-11 shows a released ACH payment of $64,000 referencing INV-11 and CON-04 on 2025-09-12.",
+          "source_document_id": "REC-066",
+          "source_excerpt": "REC-066 / PAY-11 2025-09-12 ... INVOICE REFERENCE INV-11 ... CONTRACT CON-04 ... STATUS Released ... TOTAL $64,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "PAYMENT",
+          "identifier_value": "ACH-SYN-11",
+          "source_excerpt": "ACH TRACE ACH-SYN-11"
+        },
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "INV-11",
+          "source_excerpt": "INVOICE REFERENCE INV-11"
+        },
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-04",
+          "source_excerpt": "CONTRACT CON-04"
+        }
+      ]
+    },
+    {
+      "description": "Email regarding missing acceptance for INV-11 and request to hold payment.",
+      "document_date": "2025-09-10",
+      "document_id": "REC-088",
+      "document_type": "Internal Email",
+      "evidence_references": [
+        "REC-066"
+      ],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "Email states missing signed inspection/acceptance for INV-11 and requests a hold on release.",
+          "source_document_id": "REC-088",
+          "source_excerpt": "INV-11 for $64,000 is in the payment queue against PO-11 / CON-04. I have the invoice but cannot locate a signed inspection or acceptance record. Please hold the release until Public Works supplies the signed acceptance or advise how you want the exception handled.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "INV-11",
+          "source_excerpt": "INV-11 for $64,000 is in the payment queue against PO-11 / CON-04"
+        },
+        {
+          "identifier_type": "PURCHASE_ORDER",
+          "identifier_value": "PO-11",
+          "source_excerpt": "against PO-11 / CON-04"
+        },
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-04",
+          "source_excerpt": "against PO-11 / CON-04"
+        }
+      ]
+    },
+    {
+      "description": "Withholding register entry documenting full withholding of INV-11 and key details.",
+      "document_date": "2026-09-29",
+      "document_id": "REC-PR-001",
+      "document_type": "Withholding Register Entry",
+      "evidence_references": [],
+      "responsiveness": "RESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "The register shows full withholding of INV-11 due to bank routing information.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Withhold entire invoice from electronic release. Reason entered: invoice contains bank routing information.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "INV-11 details documented: invoice 03-2024/26-11 dated 2025-09-05 for $64,000.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Invoice 03-2024/26-11 | 2025-09-05 | $64,000",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "INVOICE",
+          "identifier_value": "03-2024/26-11",
+          "source_excerpt": "Invoice 03-2024/26-11 | 2025-09-05 | $64,000"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "Fenmar Pumpworks LLC",
+          "source_excerpt": "Vendor Fenmar Pumpworks LLC"
+        }
+      ]
+    },
+    {
+      "description": "CON-X01 2023 short-term drainage agreement with Bracken Sluice (out of requested period/scope).",
+      "document_date": "2023-09-05",
+      "document_id": "REC-VAR-001",
+      "document_type": "Contract",
+      "evidence_references": [],
+      "responsiveness": "NONRESPONSIVE",
+      "claim_evidence": [
+        {
+          "claim": "Agreement date Sept 5, 2023; scope period ends Nov 30, 2023 (pre-dates the request period for CON-01).",
+          "source_document_id": "REC-VAR-001",
+          "source_excerpt": "Agreement date: September 5, 2023 ... Service period: September 11, 2023 through November 30, 2023 ... This agreement does not authorize services in any subsequent calendar year.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "source_identifiers": [
+        {
+          "identifier_type": "CONTRACT",
+          "identifier_value": "CON-X01",
+          "source_excerpt": "Municipal Services Agreement\nCON-X01 | REC-VAR-001"
+        },
+        {
+          "identifier_type": "VENDOR",
+          "identifier_value": "Bracken Sluice Services LLC",
+          "source_excerpt": "Contracting parties: Town of Cypress Junction and Bracken Sluice Services LLC"
+        }
+      ]
+    }
+  ],
+  "duplicate_and_irrelevant_documents": [
+    {
+      "classification": "DISTINCT_TRANSACTION",
+      "document_ids": [
+        "REC-064",
+        "REC-069"
+      ],
+      "evidence_references": [
+        "REC-051",
+        "REC-064",
+        "REC-069"
+      ],
+      "explanation": "Two separate ACH release confirmations (ACH-SYN-09 and ACH-SYN-14) each reference the same invoice INV-09 for $18,000.",
+      "claim_evidence": [
+        {
+          "claim": "Two separate payment release confirmations each reference INV-09 and show $18,000.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Second confirmation also references INV-09 for $18,000.",
+          "source_document_id": "REC-069",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "classification": "OUT_OF_SCOPE",
+      "document_ids": [
+        "REC-VAR-001"
+      ],
+      "evidence_references": [
+        "REC-VAR-001"
+      ],
+      "explanation": "CON-X01 expired in 2023 and does not fall within the request’s 2024–2026 periods.",
+      "claim_evidence": [
+        {
+          "claim": "CON-X01 service period ends November 30, 2023.",
+          "source_document_id": "REC-VAR-001",
+          "source_excerpt": "Service period: September 11, 2023 through November 30, 2023",
+          "support_type": "DIRECT"
+        }
+      ]
+    }
+  ],
+  "executive_summary": "Five requests were evaluated. POL-01 (procurement policy) was produced; no revisions were identified in the record. CON-01 was produced without its signature page(s); Exhibit A was included. The council approval APR-06 for AMD-01 was produced, but the executed amendment instrument was not furnished. INV-09 and two ACH confirmations referencing that invoice were produced; the two releases total $36,000 against an $18,000 invoice and require verification. For INV-11, the invoice was withheld with a stated reason (bank routing information); a payment release confirmation and internal email about missing acceptance were produced, and the custodian represents that no signed acceptance form was created. Several items require human review: missing CON-01 signature page(s), absence of the executed AMD-01 instrument, verification of potential duplicate payment release for INV-09, and the hold-then-release sequence for INV-11.",
+  "financial_reconciliation": [
+    {
+      "analysis": "Council approval APR-06 authorizes an increase of $24,000 to CON-01’s original $120,000 ceiling, indicating a revised ceiling of $144,000. The executed amendment AMD-01 was not produced, so execution of the change is not documented here.",
+      "comparison_amount": 144000,
+      "difference_amount": 24000,
+      "evidence_references": [
+        "REC-012",
+        "REC-024"
+      ],
+      "percentage_change": 20,
+      "reconciliation_type": "CONTRACT_VALUE",
+      "reference_amount": 120000,
+      "reference_id": "CON-01",
+      "settlement_status": "NOT_APPLICABLE",
+      "transaction_references": [],
+      "claim_evidence": [
+        {
+          "claim": "Original contract ceiling is $120,000.00.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Total compensation under this original agreement shall not exceed $120,000.00.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Council approved AMD-01 adding $24,000, increasing ceiling to $144,000.00.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Amount authorized: $24,000.00 ... original ceiling of $120,000.00 is increased to $144,000.00.",
+          "support_type": "DIRECT"
+        }
+      ],
+      "authorization_status": "DOCUMENTED",
+      "execution_status": "NOT_DOCUMENTED",
+      "payment_release_status": "NOT_APPLICABLE"
+    },
+    {
+      "analysis": "Two separate ACH release confirmations (ACH-SYN-09 and ACH-SYN-14) each show $18,000 released against INV-09, totaling $36,000. Bank settlement is not independently verified in the record.",
+      "comparison_amount": 36000,
+      "difference_amount": 18000,
+      "evidence_references": [
+        "REC-051",
+        "REC-064",
+        "REC-069"
+      ],
+      "percentage_change": 100,
+      "reconciliation_type": "INVOICE_PAYMENT",
+      "reference_amount": 18000,
+      "reference_id": "INV-09",
+      "settlement_status": "UNVERIFIED",
+      "transaction_references": [
+        "ACH-SYN-09",
+        "ACH-SYN-14"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "Invoice INV-09 totals $18,000.00.",
+          "source_document_id": "REC-051",
+          "source_excerpt": "TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "First release confirmation shows $18,000 for INV-09.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Second release confirmation shows $18,000 for INV-09.",
+          "source_document_id": "REC-069",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "authorization_status": "UNCERTAIN",
+      "execution_status": "NOT_APPLICABLE",
+      "payment_release_status": "DOCUMENTED"
+    },
+    {
+      "analysis": "INV-11 is documented at $64,000 on 2025-09-05 in the withholding register; one ACH release confirmation for that amount is present (ACH-SYN-11). No bank settlement evidence was produced.",
+      "comparison_amount": 64000,
+      "difference_amount": 0,
+      "evidence_references": [
+        "REC-PR-001",
+        "REC-066"
+      ],
+      "percentage_change": 0,
+      "reconciliation_type": "INVOICE_PAYMENT",
+      "reference_amount": 64000,
+      "reference_id": "INV-11",
+      "settlement_status": "UNVERIFIED",
+      "transaction_references": [
+        "ACH-SYN-11"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "INV-11 documented as $64,000 on 2025-09-05.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Invoice 03-2024/26-11 | 2025-09-05 | $64,000",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Release confirmation shows $64,000 referencing INV-11 on 2025-09-12.",
+          "source_document_id": "REC-066",
+          "source_excerpt": "REC-066 / PAY-11 2025-09-12 ... INVOICE REFERENCE INV-11 ... TOTAL $64,000.00",
+          "support_type": "DIRECT"
+        }
+      ],
+      "authorization_status": "UNCERTAIN",
+      "execution_status": "NOT_APPLICABLE",
+      "payment_release_status": "DOCUMENTED"
+    }
+  ],
+  "human_review_items": [
+    "Obtain and verify the executed signature page(s) for CON-01 (Page 3 of 3) to confirm execution.",
+    "Locate or produce the executed AMD-01 instrument (signatures and terms) corresponding to APR-06.",
+    "Investigate whether INV-09 was released twice (ACH-SYN-09 and ACH-SYN-14) and obtain bank settlement records and any void/reversal/adjustment documents.",
+    "Confirm management approval/exception for releasing payment on INV-11 after the 2025-09-10 hold request and in the absence of a signed acceptance form.",
+    "Consider producing a redacted version of INV-11 omitting bank routing details instead of a full withhold, or document legal basis for full withholding with specificity.",
+    "Confirm whether any revisions to POL-01 were in effect from 2024-01-01 through 2026-08-31; if none, provide a no-revisions statement."
+  ],
+  "limitations": [
+    "This analysis relies solely on the provided records. Absence of documents in the production is not proof they do not exist.",
+    "ACH disbursement confirmations are not independent evidence of bank settlement; no bank statements or clearing confirmations were provided.",
+    "The executed AMD-01 instrument was not produced; contract value change execution is therefore not verified here.",
+    "INV-11 invoice content was withheld; invoice details are taken from the produced withholding register entry."
+  ],
+  "matter_information": {
+    "agency": "Town of Cypress Junction, Louisiana",
+    "matter_id": "PRR-MVP-01",
+    "request_date": "2026-09-01",
+    "response_date": "2026-10-20"
+  },
+  "outstanding_records": [
+    {
+      "evidence_references": [
+        "REC-012"
+      ],
+      "recommended_action": "Produce Page 3 of 3 (executed signature page) for CON-01 or confirm its status and location in the official file.",
+      "record_description": "CON-01 executed signature page(s) (Page 3 of 3 indicated by page numbering).",
+      "record_status": "INCOMPLETE",
+      "request_id": "2",
+      "claim_evidence": [
+        {
+          "claim": "Produced copy shows only Pages 1 and 2 of 3.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Synthetic municipal record Page 1 of 3 ... Page 2 of 3",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "evidence_references": [
+        "REC-024",
+        "PRR-MVP-01-L01"
+      ],
+      "recommended_action": "Search Clerk and Purchasing files for the executed AMD-01 instrument; if none exists, provide creation status and explanation; if located, produce with signatures.",
+      "record_description": "Executed amendment AMD-01 to CON-01 (Basin 7).",
+      "record_status": "MISSING",
+      "request_id": "3",
+      "claim_evidence": [
+        {
+          "claim": "APR-06 refers to AMD-01 and indicates execution to follow approval.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Amendment instrument AMD-01 is incorporated by reference ... the amendment instrument is to be executed following this action.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Custodian reports AMD-01 instrument not furnished with this transmission.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "The clerk has not furnished a separate amendment instrument with this transmission.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "evidence_references": [
+        "REC-PR-001",
+        "PRR-MVP-01-L01"
+      ],
+      "recommended_action": "Provide a redacted copy of INV-11 removing bank routing fields, or specify the statutory basis for full withholding and consider in-camera review.",
+      "record_description": "INV-11 invoice document (currently fully withheld).",
+      "record_status": "WITHHELD",
+      "request_id": "5",
+      "claim_evidence": [
+        {
+          "claim": "Full withholding recorded due to bank routing information.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Withhold entire invoice from electronic release. Reason entered: invoice contains bank routing information.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "evidence_references": [
+        "PRR-MVP-01-L01",
+        "REC-088"
+      ],
+      "recommended_action": "Confirm whether any alternative acceptance evidence (e.g., acceptance emails, inspection logs) exists; if truly none, provide written confirmation of nonexistence.",
+      "record_description": "Signed inspection/acceptance documentation for INV-11.",
+      "record_status": "REPRESENTED_NONEXISTENT",
+      "request_id": "5",
+      "claim_evidence": [
+        {
+          "claim": "Custodian represents no signed acceptance form was created for INV-11.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "Public Works reports that no signed acceptance form was created for this invoice.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "evidence_references": [
+        "REC-064",
+        "REC-069"
+      ],
+      "recommended_action": "Produce any void/reversal/adjustment records or explanations related to the two ACH releases for INV-09; provide bank settlement evidence showing final cleared amount(s).",
+      "record_description": "Voids/reversals/adjustments or settlement records for ACH-SYN-09 and ACH-SYN-14 (INV-09).",
+      "record_status": "UNCERTAIN",
+      "request_id": "4",
+      "claim_evidence": [
+        {
+          "claim": "Two separate ACH release confirmations reference INV-09 for $18,000 each.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Second ACH release confirmation also references INV-09 for $18,000.",
+          "source_document_id": "REC-069",
+          "source_excerpt": "INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ]
+    }
+  ],
+  "recommended_follow_up_actions": [
+    "Request and produce the executed signature page(s) for CON-01 to confirm contract execution.",
+    "Locate and produce the executed amendment AMD-01; if not executed, obtain a written explanation and any ratification or corrective actions.",
+    "Provide a redacted copy of INV-11 or detailed legal justification for full withholding; consider segregating non-exempt fields.",
+    "Obtain bank statements or settlement confirmations and any void/reversal documentation to reconcile the two ACH releases for INV-09.",
+    "Document whether an exception approval authorized releasing INV-11 despite the hold request and absent signed acceptance; produce related approvals if they exist.",
+    "Issue a no-revisions certification for POL-01 for 2024-01-01 to 2026-08-31 if accurate, or produce any superseding or revised versions."
+  ],
+  "request_reconciliation": [
+    {
+      "established_deficiencies": [],
+      "evidence_references": [
+        "REC-090"
+      ],
+      "human_review_required": false,
+      "production_status": "FULLY_PRODUCED",
+      "request_id": "1",
+      "requested_records": "Town's competitive procurement policy (POL-01), including any revisions in effect from 2024-01-01 through 2026-08-31.",
+      "residual_uncertainties": [
+        "No statement regarding whether POL-01 was revised during the period; only the 2024-01-01 effective version was produced."
+      ],
+      "responsive_document_ids": [
+        "REC-090"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "POL-01 policy effective 2024-01-01 was produced.",
+          "source_document_id": "REC-090",
+          "source_excerpt": "Date / effective date 2024-01-01 ... Status Effective | Municipal administrative policy",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "established_deficiencies": [
+        "CON-01 signature page(s) missing from production; only Pages 1 and 2 of 3 are present."
+      ],
+      "evidence_references": [
+        "REC-012",
+        "REC-012-SOW"
+      ],
+      "human_review_required": true,
+      "production_status": "PARTIALLY_PRODUCED",
+      "request_id": "2",
+      "requested_records": "Original executed drainage-clearing agreement with Bracken Sluice Services LLC (CON-01), including all signature pages and incorporated Exhibit A, for 2024-01-01 through 2026-08-31.",
+      "residual_uncertainties": [
+        "Whether the executed signature page exists in the official file and was omitted inadvertently."
+      ],
+      "responsive_document_ids": [
+        "REC-012",
+        "REC-012-SOW"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "Only Pages 1 and 2 of 3 of CON-01 were produced; Exhibit A was produced.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "LexAudit | CON-01 | Synthetic municipal record Page 1 of 3 ... Page 2 of 3",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Exhibit A (CON-01-SOW-A) was produced.",
+          "source_document_id": "REC-012",
+          "source_excerpt": "Exhibit A | Statement of Work ... Original compensation ceiling: $120,000.00",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "established_deficiencies": [
+        "Executed amendment AMD-01 instrument not produced; only APR-06 council approval provided."
+      ],
+      "evidence_references": [
+        "REC-024",
+        "PRR-MVP-01-L01"
+      ],
+      "human_review_required": true,
+      "production_status": "PARTIALLY_PRODUCED",
+      "request_id": "3",
+      "requested_records": "Executed Basin 7 additional-work amendment (AMD-01) to CON-01, including its signature pages, and the associated council approval (APR-06), for 2025-06-01 through 2025-07-31.",
+      "residual_uncertainties": [
+        "Whether AMD-01 was executed and filed; if executed, its terms and signatures remain unverified here."
+      ],
+      "responsive_document_ids": [
+        "REC-024"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "Council approval APR-06 was produced.",
+          "source_document_id": "REC-024",
+          "source_excerpt": "Action date: July 14, 2025 ... Action: Approved ... Amount authorized: $24,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Custodian indicates the AMD-01 instrument was not furnished in this transmission.",
+          "source_document_id": "PRR-MVP-01-L01",
+          "source_excerpt": "The clerk has not furnished a separate amendment instrument with this transmission.",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "established_deficiencies": [
+        "Two separate ACH release confirmations produced for the same invoice amount; potential duplicate release requires verification."
+      ],
+      "evidence_references": [
+        "REC-051",
+        "REC-064",
+        "REC-069"
+      ],
+      "human_review_required": true,
+      "production_status": "FULLY_PRODUCED",
+      "request_id": "4",
+      "requested_records": "Fenmar Pumpworks LLC preventive-maintenance invoice INV-09 and all municipal ACH disbursement confirmations against that invoice, dated 2025-05-01 through 2025-08-31.",
+      "residual_uncertainties": [
+        "Whether one of the releases was voided/reversed or otherwise adjusted; bank settlement not evidenced."
+      ],
+      "responsive_document_ids": [
+        "REC-051",
+        "REC-064",
+        "REC-069"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "INV-09 totals $18,000.00.",
+          "source_document_id": "REC-051",
+          "source_excerpt": "TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Two separate ACH release confirmations each reference INV-09 for $18,000.",
+          "source_document_id": "REC-064",
+          "source_excerpt": "REC-064 / PAY-09 ... INVOICE REFERENCE INV-09 ... TOTAL $18,000.00",
+          "support_type": "DIRECT"
+        }
+      ]
+    },
+    {
+      "established_deficiencies": [
+        "INV-11 withheld in full; no signed acceptance form exists per custodian; only one release confirmation provided."
+      ],
+      "evidence_references": [
+        "REC-PR-001",
+        "REC-066",
+        "REC-088",
+        "PRR-MVP-01-L01"
+      ],
+      "human_review_required": true,
+      "production_status": "PARTIALLY_PRODUCED",
+      "request_id": "5",
+      "requested_records": "INV-11, its municipal ACH disbursement confirmation, signed inspection or acceptance documentation, and internal correspondence about missing acceptance, dated 2025-08-01 through 2025-09-30.",
+      "residual_uncertainties": [
+        "Whether alternative acceptance evidence (e.g., emails, logs) exists; whether payment release complied with internal policy given the hold request."
+      ],
+      "responsive_document_ids": [
+        "REC-066",
+        "REC-088",
+        "REC-PR-001"
+      ],
+      "claim_evidence": [
+        {
+          "claim": "INV-11 was withheld due to bank routing information; withholding recorded.",
+          "source_document_id": "REC-PR-001",
+          "source_excerpt": "Withhold entire invoice from electronic release. Reason entered: invoice contains bank routing information.",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "Email documents missing acceptance and a request to hold release.",
+          "source_document_id": "REC-088",
+          "source_excerpt": "cannot locate a signed inspection or acceptance record. Please hold the release until Public Works supplies the signed acceptance...",
+          "support_type": "DIRECT"
+        },
+        {
+          "claim": "One ACH release confirmation for INV-11 was produced.",
+          "source_document_id": "REC-066",
+          "source_excerpt": "REC-066 / PAY-11 2025-09-12 ... INVOICE REFERENCE INV-11 ... STATUS Released",
+          "support_type": "DIRECT"
+        }
+      ]
+    }
+  ],
+  "verification_notice": "This report reflects an evidence-grounded reconciliation of the supplied public records request and production. All findings are limited to the provided materials. Absence of a record in the production is not proof of nonexistence. Financial release confirmations are not bank settlement evidence unless independently verified. No legal conclusions about statutory compliance are made. If material decisions will rely on these findings, independent human review and verification are recommended."
+}

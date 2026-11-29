@@ -1,0 +1,776 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "completion_marker": {
+      "enum": [
+        "END_OF_LEXAUDIT_REPORT"
+      ],
+      "type": "string"
+    },
+    "custodian_representations": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "assessment": {
+            "type": "string"
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "human_review_required": {
+            "type": "boolean"
+          },
+          "representation": {
+            "type": "string"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          }
+        },
+        "required": [
+          "representation",
+          "assessment",
+          "evidence_references",
+          "human_review_required",
+          "claim_evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "discrepancies": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "calculation": {
+            "type": "string"
+          },
+          "category": {
+            "enum": [
+              "FACTUAL",
+              "CHRONOLOGICAL",
+              "FINANCIAL",
+              "CONTRACTUAL",
+              "OTHER"
+            ],
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "evidentiary_status": {
+            "enum": [
+              "DOCUMENTED_FACT",
+              "CUSTODIAN_REPRESENTATION",
+              "REASONABLE_INFERENCE",
+              "UNRESOLVED"
+            ],
+            "type": "string"
+          },
+          "finding_id": {
+            "type": "string"
+          },
+          "human_review_required": {
+            "type": "boolean"
+          },
+          "significance": {
+            "type": "string"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          }
+        },
+        "required": [
+          "finding_id",
+          "category",
+          "description",
+          "calculation",
+          "significance",
+          "evidentiary_status",
+          "evidence_references",
+          "human_review_required",
+          "claim_evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "document_inventory": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "description": {
+            "type": "string"
+          },
+          "document_date": {
+            "type": "string"
+          },
+          "document_id": {
+            "type": "string"
+          },
+          "document_type": {
+            "type": "string"
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "responsiveness": {
+            "enum": [
+              "RESPONSIVE",
+              "PARTIALLY_RESPONSIVE",
+              "NONRESPONSIVE",
+              "UNCERTAIN"
+            ],
+            "type": "string"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          },
+          "source_identifiers": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "identifier_type": {
+                  "type": "string",
+                  "enum": [
+                    "CONTRACT",
+                    "INVOICE",
+                    "PURCHASE_ORDER",
+                    "PAYMENT",
+                    "AMENDMENT",
+                    "VENDOR",
+                    "OTHER"
+                  ],
+                  "description": "Type of identifier."
+                },
+                "identifier_value": {
+                  "type": "string",
+                  "description": "Exact identifier or vendor name appearing in this document."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from this document containing the identifier."
+                }
+              },
+              "required": [
+                "identifier_type",
+                "identifier_value",
+                "source_excerpt"
+              ]
+            },
+            "description": "Identifiers actually appearing in this particular document, not inferred from related documents. Empty when none are available."
+          }
+        },
+        "required": [
+          "document_id",
+          "document_type",
+          "document_date",
+          "description",
+          "responsiveness",
+          "evidence_references",
+          "claim_evidence",
+          "source_identifiers"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "duplicate_and_irrelevant_documents": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "classification": {
+            "enum": [
+              "DUPLICATE",
+              "DISTINCT_TRANSACTION",
+              "IRRELEVANT",
+              "OUT_OF_SCOPE"
+            ],
+            "type": "string"
+          },
+          "document_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "explanation": {
+            "type": "string"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          }
+        },
+        "required": [
+          "document_ids",
+          "classification",
+          "explanation",
+          "evidence_references",
+          "claim_evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "executive_summary": {
+      "type": "string"
+    },
+    "financial_reconciliation": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "analysis": {
+            "type": "string"
+          },
+          "comparison_amount": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "difference_amount": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "percentage_change": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "reconciliation_type": {
+            "enum": [
+              "INVOICE_PAYMENT",
+              "CONTRACT_VALUE",
+              "OTHER"
+            ],
+            "type": "string"
+          },
+          "reference_amount": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "reference_id": {
+            "type": "string"
+          },
+          "settlement_status": {
+            "enum": [
+              "VERIFIED",
+              "UNVERIFIED",
+              "NOT_APPLICABLE"
+            ],
+            "type": "string",
+            "description": "Use NOT_APPLICABLE for contract value comparisons; VERIFIED only when independent evidence establishes settlement, not merely payment release."
+          },
+          "transaction_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          },
+          "authorization_status": {
+            "type": "string",
+            "enum": [
+              "DOCUMENTED",
+              "NOT_DOCUMENTED",
+              "UNCERTAIN",
+              "NOT_APPLICABLE"
+            ],
+            "description": "Whether relevant authorization is documented, not a determination of legal validity."
+          },
+          "execution_status": {
+            "type": "string",
+            "enum": [
+              "DOCUMENTED",
+              "NOT_DOCUMENTED",
+              "UNCERTAIN",
+              "NOT_APPLICABLE"
+            ],
+            "description": "Whether execution of the relevant contract or amendment is evidenced; absence of evidence is not proof of nonexecution."
+          },
+          "payment_release_status": {
+            "type": "string",
+            "enum": [
+              "DOCUMENTED",
+              "NOT_DOCUMENTED",
+              "UNCERTAIN",
+              "NOT_APPLICABLE"
+            ],
+            "description": "Whether a payment release is documented; release is not settlement."
+          }
+        },
+        "required": [
+          "reference_id",
+          "reconciliation_type",
+          "reference_amount",
+          "comparison_amount",
+          "difference_amount",
+          "percentage_change",
+          "transaction_references",
+          "settlement_status",
+          "analysis",
+          "evidence_references",
+          "claim_evidence",
+          "authorization_status",
+          "execution_status",
+          "payment_release_status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "human_review_items": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "limitations": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "matter_information": {
+      "additionalProperties": false,
+      "properties": {
+        "agency": {
+          "type": "string"
+        },
+        "matter_id": {
+          "type": "string"
+        },
+        "request_date": {
+          "type": "string"
+        },
+        "response_date": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "matter_id",
+        "agency",
+        "request_date",
+        "response_date"
+      ],
+      "type": "object"
+    },
+    "outstanding_records": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "recommended_action": {
+            "type": "string"
+          },
+          "record_description": {
+            "type": "string"
+          },
+          "record_status": {
+            "enum": [
+              "MISSING",
+              "INCOMPLETE",
+              "WITHHELD",
+              "NOT_LOCATED",
+              "REPRESENTED_NONEXISTENT",
+              "UNCERTAIN"
+            ],
+            "type": "string"
+          },
+          "request_id": {
+            "type": "string"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          }
+        },
+        "required": [
+          "request_id",
+          "record_description",
+          "record_status",
+          "evidence_references",
+          "recommended_action",
+          "claim_evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "recommended_follow_up_actions": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "request_reconciliation": {
+      "items": {
+        "additionalProperties": false,
+        "properties": {
+          "established_deficiencies": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "evidence_references": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "human_review_required": {
+            "type": "boolean",
+            "description": "True when material residual uncertainties, discrepancies, or verification needs remain."
+          },
+          "production_status": {
+            "enum": [
+              "FULLY_PRODUCED",
+              "PARTIALLY_PRODUCED",
+              "NO_RESPONSIVE_DOCUMENT_IDENTIFIED",
+              "NO_RECORDS_REPRESENTED_TO_EXIST",
+              "REQUIRES_HUMAN_REVIEW"
+            ],
+            "type": "string"
+          },
+          "request_id": {
+            "type": "string"
+          },
+          "requested_records": {
+            "type": "string"
+          },
+          "residual_uncertainties": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "responsive_document_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          },
+          "claim_evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "claim": {
+                  "type": "string",
+                  "description": "One material assertion, stated independently."
+                },
+                "source_document_id": {
+                  "type": "string",
+                  "description": "Exact document_inventory document_id for the produced source."
+                },
+                "source_excerpt": {
+                  "type": "string",
+                  "description": "Verbatim excerpt from the supplied source; never fabricate a quotation."
+                },
+                "support_type": {
+                  "type": "string",
+                  "enum": [
+                    "DIRECT",
+                    "CUSTODIAN_REPRESENTATION",
+                    "INFERENCE",
+                    "CONTEXT_ONLY"
+                  ],
+                  "description": "Relationship of excerpt to assertion. An inference is not a documented fact."
+                }
+              },
+              "required": [
+                "claim",
+                "source_document_id",
+                "source_excerpt",
+                "support_type"
+              ]
+            },
+            "description": "Claim-specific source excerpts for material assertions in this entry. Use separate entries for multiple sources; absence of a record is not itself a quotable fact. Do not invent evidence; flag unresolved support for human review."
+          }
+        },
+        "required": [
+          "request_id",
+          "requested_records",
+          "production_status",
+          "responsive_document_ids",
+          "established_deficiencies",
+          "residual_uncertainties",
+          "human_review_required",
+          "evidence_references",
+          "claim_evidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "verification_notice": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "matter_information",
+    "executive_summary",
+    "document_inventory",
+    "request_reconciliation",
+    "outstanding_records",
+    "discrepancies",
+    "financial_reconciliation",
+    "duplicate_and_irrelevant_documents",
+    "custodian_representations",
+    "human_review_items",
+    "recommended_follow_up_actions",
+    "limitations",
+    "verification_notice",
+    "completion_marker"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "path": "document_inventory[5].claim_evidence[0]",
+    "source_document_id": "REC-024-APR-06",
+    "original": "Action date: July 14, 2025\nSubject: AMD-01 | Bracken Sluice Services LLC\nAction: Approved\nAmount authorized: $24,000.00\n...\noriginal ceiling of $120,000.00 is increased to $144,000.00.",
+    "replacement": "Action date: July 14, 2025\nSubject: AMD-01 | Bracken Sluice Services LLC\nProcurement file: SOL-01 | CON-01\nAction: Approved\nAmount authorized: $24,000.00\nMatter presented\nAdditional Basin 7 sediment removal. Amendment instrument AMD-01 is incorporated by reference; the\noriginal ceiling of $120,000.00 is increased to $144,000.00."
+  },
+  {
+    "path": "document_inventory[6].claim_evidence[0]",
+    "source_document_id": "REC-051-INV-09",
+    "original": "INVOICE NUMBER 03-2024/26-09\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE NUMBER 03-2024/26-09\nCONTRACT / PO CON-03 / PO-09\nSERVICE DATE 2025-05-09\nService description Extended amount\nPump inspection and servicing $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "document_inventory[7].claim_evidence[0]",
+    "source_document_id": "REC-064-PAY-09",
+    "original": "INVOICE REFERENCE INV-09\n...\nSTATUS Released\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-09\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "document_inventory[8].claim_evidence[0]",
+    "source_document_id": "REC-069-PAY-14",
+    "original": "INVOICE REFERENCE INV-09\n...\nSTATUS Released\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-14\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "document_inventory[9].claim_evidence[0]",
+    "source_document_id": "REC-066-PAY-11",
+    "original": "INVOICE REFERENCE INV-11\n...\nSTATUS Released\n...\nTOTAL $64,000.00",
+    "replacement": "INVOICE REFERENCE INV-11\nCONTRACT CON-04\nACH TRACE ACH-SYN-11\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $64,000.00\nTOTAL $64,000.00"
+  },
+  {
+    "path": "request_reconciliation[0].claim_evidence[0]",
+    "source_document_id": "REC-090-POL-01",
+    "original": "Record reference REC-090 / POL-01\nDate / effective date 2024-01-01",
+    "replacement": "Record reference REC-090 / POL-01\nIssuing office Purchasing\nDate / effective date 2024-01-01"
+  },
+  {
+    "path": "request_reconciliation[2].claim_evidence[0]",
+    "source_document_id": "REC-024-APR-06",
+    "original": "Action date: July 14, 2025\n...\nAction: Approved",
+    "replacement": "Action date: July 14, 2025\nSubject: AMD-01 | Bracken Sluice Services LLC\nProcurement file: SOL-01 | CON-01\nAction: Approved"
+  },
+  {
+    "path": "discrepancies[0].claim_evidence[1]",
+    "source_document_id": "REC-064-PAY-09",
+    "original": "INVOICE REFERENCE INV-09\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-09\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "discrepancies[0].claim_evidence[2]",
+    "source_document_id": "REC-069-PAY-14",
+    "original": "INVOICE REFERENCE INV-09\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-14\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "discrepancies[1].claim_evidence[1]",
+    "source_document_id": "REC-024-APR-06",
+    "original": "Action date: July 14, 2025\n...\nAction: Approved",
+    "replacement": "Action date: July 14, 2025\nSubject: AMD-01 | Bracken Sluice Services LLC\nProcurement file: SOL-01 | CON-01\nAction: Approved"
+  },
+  {
+    "path": "discrepancies[2].claim_evidence[1]",
+    "source_document_id": "REC-066-PAY-11",
+    "original": "INVOICE REFERENCE INV-11\n...\nSTATUS Released",
+    "replacement": "INVOICE REFERENCE INV-11\nCONTRACT CON-04\nACH TRACE ACH-SYN-11\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released"
+  },
+  {
+    "path": "financial_reconciliation[0].claim_evidence[1]",
+    "source_document_id": "REC-024-APR-06",
+    "original": "Amount authorized: $24,000.00\n...\noriginal ceiling of $120,000.00 is increased to $144,000.00.",
+    "replacement": "Amount authorized: $24,000.00\nMatter presented\nAdditional Basin 7 sediment removal. Amendment instrument AMD-01 is incorporated by reference; the\noriginal ceiling of $120,000.00 is increased to $144,000.00."
+  },
+  {
+    "path": "financial_reconciliation[1].claim_evidence[1]",
+    "source_document_id": "REC-064-PAY-09",
+    "original": "INVOICE REFERENCE INV-09\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-09\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "financial_reconciliation[1].claim_evidence[2]",
+    "source_document_id": "REC-069-PAY-14",
+    "original": "INVOICE REFERENCE INV-09\n...\nTOTAL $18,000.00",
+    "replacement": "INVOICE REFERENCE INV-09\nCONTRACT CON-03\nACH TRACE ACH-SYN-14\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $18,000.00\nTOTAL $18,000.00"
+  },
+  {
+    "path": "financial_reconciliation[2].claim_evidence[1]",
+    "source_document_id": "REC-066-PAY-11",
+    "original": "INVOICE REFERENCE INV-11\n...\nSTATUS Released\n...\nTOTAL $64,000.00",
+    "replacement": "INVOICE REFERENCE INV-11\nCONTRACT CON-04\nACH TRACE ACH-SYN-11\nRELEASED BY Calder Nivette, Finance Director (EMP-04)\nSTATUS Released\nDisbursement Amount\nACH vendor payment $64,000.00\nTOTAL $64,000.00"
+  }
+]

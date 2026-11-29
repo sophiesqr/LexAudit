@@ -1,0 +1,624 @@
+app:
+  description: An AI-powered legal technology application designed to automate public
+    records reconciliation, identify document production deficiencies, analyze regulatory
+    compliance, and generate source-grounded analytical reports through structured
+    LLM workflows and human-in-the-loop validation.
+  icon: 📄
+  icon_background: '#E9F0FF'
+  icon_type: emoji
+  mode: workflow
+  name: LexAudit V1.3 — Failure Integration Test
+  use_icon_as_answer_icon: false
+dependencies: []
+kind: app
+site:
+  chat_color_theme: null
+  chat_color_theme_inverted: false
+  copyright: null
+  custom_disclaimer: ''
+  default_language: en-US
+  description: null
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  input_placeholder: null
+  privacy_policy: null
+  show_workflow_steps: true
+  title: LexAudit — Public Records Compliance Analyzer
+  use_icon_as_answer_icon: false
+version: 0.7.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload:
+      allowed_file_extensions:
+      - .JPG
+      - .JPEG
+      - .PNG
+      - .GIF
+      - .WEBP
+      - .SVG
+      allowed_file_types:
+      - image
+      allowed_file_upload_methods:
+      - local_file
+      - remote_url
+      enabled: false
+      fileUploadConfig:
+        attachment_image_file_size_limit: 2
+        audio_file_size_limit: 50
+        batch_count_limit: 5
+        file_size_limit: 15
+        file_upload_limit: 50
+        image_file_batch_limit: 10
+        image_file_size_limit: 10
+        knowledge_file_size_limit: 15
+        single_chunk_attachment_limit: 10
+        skill_file_size_limit: 50
+        video_file_size_limit: 100
+        workflow_file_upload_limit: 10
+      image:
+        enabled: false
+        number_limits: 3
+        transfer_methods:
+        - local_file
+        - remote_url
+      number_limits: 3
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: document-extractor
+      id: 1795923377070-source-1795923642848-target
+      source: '1795923377070'
+      sourceHandle: source
+      target: '1795923642848'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: document-extractor
+      id: 1795923642848-source-1795923765320-target
+      source: '1795923642848'
+      sourceHandle: source
+      target: '1795923765320'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: if-else
+      id: 1795927978591-source-1795928388437-target
+      source: '1795927978591'
+      sourceHandle: source
+      target: '1795928388437'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: end
+      id: 1795928388437-true-1795924794914-target
+      source: '1795928388437'
+      sourceHandle: 'true'
+      target: '1795924794914'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: if-else
+        targetType: end
+      id: 1795928388437-false-1795928667818-target
+      source: '1795928388437'
+      sourceHandle: 'false'
+      target: '1795928667818'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: document-extractor
+        targetType: code
+      id: 1795923765320-source-1795974276104-target
+      source: '1795923765320'
+      sourceHandle: source
+      target: '1795974276104'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: code
+      id: 1795974276104-source-1795927978591-target
+      source: '1795974276104'
+      sourceHandle: source
+      target: '1795927978591'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        selected: false
+        title: User Input
+        type: start
+        variables:
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - document
+          allowed_file_upload_methods:
+          - local_file
+          default: ''
+          hide: false
+          hint: ''
+          label: Public Records Request
+          options: []
+          placeholder: ''
+          required: true
+          type: file
+          variable: records_request
+        - allowed_file_extensions: []
+          allowed_file_types:
+          - document
+          allowed_file_upload_methods:
+          - local_file
+          default: ''
+          hide: false
+          hint: ''
+          label: Government Document Production
+          options: []
+          placeholder: ''
+          required: true
+          type: file
+          variable: document_production
+      height: 135
+      id: '1795923377070'
+      position:
+        x: 80
+        y: 282
+      positionAbsolute:
+        x: 80
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        desc: Extracts text from the uploaded public records request for subsequent
+          AI analysis.
+        is_array_file: false
+        selected: false
+        title: Request Extractor
+        type: document-extractor
+        variable_selector:
+        - '1795923377070'
+        - records_request
+      height: 164
+      id: '1795923642848'
+      position:
+        x: 382
+        y: 282
+      positionAbsolute:
+        x: 382
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        desc: Extracts text from the government's responsive document production.
+        is_array_file: false
+        selected: false
+        title: Production Extractor
+        type: document-extractor
+        variable_selector:
+        - '1795923377070'
+        - document_production
+      height: 148
+      id: '1795923765320'
+      position:
+        x: 684
+        y: 282
+      positionAbsolute:
+        x: 684
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        desc: Returns both the human-readable public records reconciliation report
+          and machine-readable structured JSON following successful automated validation.
+        outputs:
+        - value_selector:
+          - '1795927978591'
+          - validated_report
+          value_type: string
+          variable: compliance_report
+        - value_selector:
+          - '1795927978591'
+          - validated_json
+          value_type: string
+          variable: structured_json
+        - value_selector:
+          - '1795927978591'
+          - validation_status
+          value_type: string
+          variable: validation_status
+        - value_selector:
+          - '1795927978591'
+          - validation_message
+          value_type: string
+          variable: validation_message
+        selected: false
+        title: Reconciliation Report
+        type: end
+      height: 258
+      id: '1795924794914'
+      position:
+        x: 2188
+        y: 282
+      positionAbsolute:
+        x: 2188
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "import json\nimport math\n\nSTATUSES = (\n    \"FULLY_PRODUCED\",\n\
+          \    \"PARTIALLY_PRODUCED\",\n    \"NO_RESPONSIVE_DOCUMENT_IDENTIFIED\"\
+          ,\n    \"NO_RECORDS_REPRESENTED_TO_EXIST\",\n    \"REQUIRES_HUMAN_REVIEW\"\
+          \n)\n\nMARKER = \"END_OF_LEXAUDIT_REPORT\"\n\nSCHEMA = {\n    \"matter_information\"\
+          : {\n        \"matter_id\": str,\n        \"agency\": str,\n        \"request_date\"\
+          : str,\n        \"response_date\": str\n    },\n    \"executive_summary\"\
+          : str,\n    \"document_inventory\": [{\n        \"document_id\": str,\n\
+          \        \"document_type\": str,\n        \"document_date\": str,\n    \
+          \    \"description\": str,\n        \"responsiveness\": (\n            \"\
+          RESPONSIVE\",\n            \"PARTIALLY_RESPONSIVE\",\n            \"NONRESPONSIVE\"\
+          ,\n            \"UNCERTAIN\"\n        ),\n        \"evidence_references\"\
+          : [str]\n    }],\n    \"request_reconciliation\": [{\n        \"request_id\"\
+          : str,\n        \"requested_records\": str,\n        \"production_status\"\
+          : STATUSES,\n        \"responsive_document_ids\": [str],\n        \"established_deficiencies\"\
+          : [str],\n        \"residual_uncertainties\": [str],\n        \"human_review_required\"\
+          : bool,\n        \"evidence_references\": [str]\n    }],\n    \"outstanding_records\"\
+          : [{\n        \"request_id\": str,\n        \"record_description\": str,\n\
+          \        \"record_status\": (\n            \"MISSING\",\n            \"\
+          INCOMPLETE\",\n            \"WITHHELD\",\n            \"NOT_LOCATED\",\n\
+          \            \"REPRESENTED_NONEXISTENT\",\n            \"UNCERTAIN\"\n \
+          \       ),\n        \"evidence_references\": [str],\n        \"recommended_action\"\
+          : str\n    }],\n    \"discrepancies\": [{\n        \"finding_id\": str,\n\
+          \        \"category\": (\n            \"FACTUAL\",\n            \"CHRONOLOGICAL\"\
+          ,\n            \"FINANCIAL\",\n            \"CONTRACTUAL\",\n          \
+          \  \"OTHER\"\n        ),\n        \"description\": str,\n        \"calculation\"\
+          : str,\n        \"significance\": str,\n        \"evidentiary_status\":\
+          \ (\n            \"DOCUMENTED_FACT\",\n            \"CUSTODIAN_REPRESENTATION\"\
+          ,\n            \"REASONABLE_INFERENCE\",\n            \"UNRESOLVED\"\n \
+          \       ),\n        \"evidence_references\": [str],\n        \"human_review_required\"\
+          : bool\n    }],\n    \"financial_reconciliation\": [{\n        \"reference_id\"\
+          : str,\n        \"reconciliation_type\": (\n            \"INVOICE_PAYMENT\"\
+          ,\n            \"CONTRACT_VALUE\",\n            \"OTHER\"\n        ),\n\
+          \        \"reference_amount\": \"nullable_number\",\n        \"comparison_amount\"\
+          : \"nullable_number\",\n        \"difference_amount\": \"nullable_number\"\
+          ,\n        \"percentage_change\": \"nullable_number\",\n        \"transaction_references\"\
+          : [str],\n        \"settlement_status\": (\n            \"VERIFIED\",\n\
+          \            \"UNVERIFIED\",\n            \"NOT_APPLICABLE\"\n        ),\n\
+          \        \"analysis\": str,\n        \"evidence_references\": [str]\n  \
+          \  }],\n    \"duplicate_and_irrelevant_documents\": [{\n        \"document_ids\"\
+          : [str],\n        \"classification\": (\n            \"DUPLICATE\",\n  \
+          \          \"DISTINCT_TRANSACTION\",\n            \"IRRELEVANT\",\n    \
+          \        \"OUT_OF_SCOPE\"\n        ),\n        \"explanation\": str,\n \
+          \       \"evidence_references\": [str]\n    }],\n    \"custodian_representations\"\
+          : [{\n        \"representation\": str,\n        \"assessment\": str,\n \
+          \       \"evidence_references\": [str],\n        \"human_review_required\"\
+          : bool\n    }],\n    \"human_review_items\": [str],\n    \"recommended_follow_up_actions\"\
+          : [str],\n    \"limitations\": [str],\n    \"verification_notice\": str,\n\
+          \    \"completion_marker\": (MARKER,)\n}\n\n\ndef is_number(value):\n  \
+          \  return (\n        type(value) in (int, float)\n        and math.isfinite(value)\n\
+          \    )\n\n\ndef validate(value, schema, path, errors):\n    if isinstance(schema,\
+          \ dict):\n        if not isinstance(value, dict):\n            errors.append(path\
+          \ + \": expected object\")\n            return\n\n        for key, rule\
+          \ in schema.items():\n            if key not in value:\n               \
+          \ errors.append(path + \".\" + key + \": missing\")\n            else:\n\
+          \                validate(\n                    value[key],\n          \
+          \          rule,\n                    path + \".\" + key,\n            \
+          \        errors\n                )\n\n        for key in value:\n      \
+          \      if key not in schema:\n                errors.append(\n         \
+          \           path + \".\" + key + \": unexpected field\"\n              \
+          \  )\n\n    elif isinstance(schema, list):\n        if not isinstance(value,\
+          \ list):\n            errors.append(path + \": expected array\")\n     \
+          \       return\n\n        for i, item in enumerate(value):\n           \
+          \ validate(\n                item,\n                schema[0],\n       \
+          \         path + \"[\" + str(i) + \"]\",\n                errors\n     \
+          \       )\n\n    elif isinstance(schema, tuple):\n        if not isinstance(value,\
+          \ str) or value not in schema:\n            errors.append(path + \": invalid\
+          \ enumeration value\")\n\n    elif schema == \"nullable_number\":\n    \
+          \    if value is not None and not is_number(value):\n            errors.append(path\
+          \ + \": expected number or null\")\n\n    elif type(value) is not schema:\n\
+          \        errors.append(path + \": incorrect data type\")\n\n\ndef validate_consistency(data,\
+          \ errors):\n    requests = data[\"request_reconciliation\"]\n\n    if not\
+          \ requests:\n        errors.append(\"No requests were analyzed.\")\n\n \
+          \   if not data[\"executive_summary\"].strip():\n        errors.append(\"\
+          Executive summary is empty.\")\n\n    if not data[\"verification_notice\"\
+          ].strip():\n        errors.append(\"Verification notice is empty.\")\n\n\
+          \    if not any(x.strip() for x in data[\"limitations\"]):\n        errors.append(\"\
+          Analysis limitations are missing.\")\n\n    request_ids = [\n        item[\"\
+          request_id\"].strip().casefold()\n        for item in requests\n    ]\n\n\
+          \    if any(not item for item in request_ids):\n        errors.append(\"\
+          Empty request identifier.\")\n\n    if len(request_ids) != len(set(request_ids)):\n\
+          \        errors.append(\"Duplicate request identifiers.\")\n\n    for item\
+          \ in data[\"outstanding_records\"]:\n        request_id = item[\"request_id\"\
+          ].strip().casefold()\n        if request_id not in request_ids:\n      \
+          \      errors.append(\n                \"Outstanding record references unknown\
+          \ request: \"\n                + item[\"request_id\"]\n            )\n\n\
+          \    evidence_categories = [\n        \"document_inventory\",\n        \"\
+          request_reconciliation\",\n        \"outstanding_records\",\n        \"\
+          discrepancies\",\n        \"financial_reconciliation\",\n        \"duplicate_and_irrelevant_documents\"\
+          ,\n        \"custodian_representations\"\n    ]\n\n    for category in evidence_categories:\n\
+          \        for i, item in enumerate(data[category]):\n            references\
+          \ = item[\"evidence_references\"]\n\n            if not any(ref.strip()\
+          \ for ref in references):\n                errors.append(\n            \
+          \        category + \"[\" + str(i)\n                    + \"]: missing evidence\
+          \ references\"\n                )\n\n    for item in data[\"financial_reconciliation\"\
+          ]:\n        ref = item[\"reference_id\"]\n        baseline = item[\"reference_amount\"\
+          ]\n        comparison = item[\"comparison_amount\"]\n        difference\
+          \ = item[\"difference_amount\"]\n        percentage = item[\"percentage_change\"\
+          ]\n\n        if baseline is None or comparison is None:\n            if\
+          \ difference is not None or percentage is not None:\n                errors.append(\n\
+          \                    ref + \": calculation uses unknown amounts\"\n    \
+          \            )\n            continue\n\n        expected_difference = comparison\
+          \ - baseline\n\n        if difference is None or not math.isclose(\n   \
+          \         difference,\n            expected_difference,\n            rel_tol=0,\n\
+          \            abs_tol=0.01\n        ):\n            errors.append(\n    \
+          \            ref + \": incorrect or missing financial difference\"\n   \
+          \         )\n\n        if baseline == 0:\n            if percentage is not\
+          \ None:\n                errors.append(\n                    ref + \": percentage\
+          \ undefined for zero baseline\"\n                )\n        else:\n    \
+          \        expected_percentage = (\n                expected_difference /\
+          \ baseline\n            ) * 100\n\n            if percentage is None or\
+          \ not math.isclose(\n                percentage,\n                expected_percentage,\n\
+          \                rel_tol=0,\n                abs_tol=0.05\n            ):\n\
+          \                errors.append(\n                    ref + \": incorrect\
+          \ or missing percentage change\"\n                )\n\n\ndef format_value(value):\n\
+          \    if value is None:\n        return \"Unknown or not applicable\"\n\n\
+          \    if isinstance(value, bool):\n        return \"Yes\" if value else \"\
+          No\"\n\n    if isinstance(value, list):\n        return \"; \".join(\n \
+          \           format_value(item) for item in value\n        ) or \"None identified\"\
+          \n\n    return str(value)\n\n\ndef render_section(title, content):\n   \
+          \ lines = [\"\", \"## \" + title, \"\"]\n\n    if isinstance(content, str):\n\
+          \        lines.append(content)\n\n    elif isinstance(content, dict):\n\
+          \        for key, value in content.items():\n            label = key.replace(\"\
+          _\", \" \").capitalize()\n            lines.append(\n                \"\
+          - **\" + label + \":** \" + format_value(value)\n            )\n\n    elif\
+          \ isinstance(content, list):\n        if not content:\n            lines.append(\"\
+          None identified in supplied materials.\")\n\n        for i, item in enumerate(content,\
+          \ 1):\n            if isinstance(item, dict):\n                lines.append(\"\
+          ### Entry \" + str(i))\n\n                for key, value in item.items():\n\
+          \                    label = key.replace(\"_\", \" \").capitalize()\n  \
+          \                  lines.append(\n                        \"- **\" + label\
+          \ + \":** \"\n                        + format_value(value)\n          \
+          \          )\n\n                lines.append(\"\")\n\n            else:\n\
+          \                lines.append(\"- \" + format_value(item))\n\n    return\
+          \ lines\n\n\ndef generate_report(data):\n    sections = [\n        (\"Matter\
+          \ Information\", \"matter_information\"),\n        (\"Executive Summary\"\
+          , \"executive_summary\"),\n        (\"Document Inventory\", \"document_inventory\"\
+          ),\n        (\"Request Reconciliation\", \"request_reconciliation\"),\n\
+          \        (\"Outstanding Records\", \"outstanding_records\"),\n        (\"\
+          Discrepancies\", \"discrepancies\"),\n        (\"Financial Reconciliation\"\
+          , \"financial_reconciliation\"),\n        (\n            \"Duplicate and\
+          \ Irrelevant Documents\",\n            \"duplicate_and_irrelevant_documents\"\
+          \n        ),\n        (\"Custodian Representations\", \"custodian_representations\"\
+          ),\n        (\"Human Review Items\", \"human_review_items\"),\n        (\"\
+          Recommended Follow-Up Actions\",\n         \"recommended_follow_up_actions\"\
+          ),\n        (\"Limitations\", \"limitations\"),\n        (\"Verification\
+          \ Notice\", \"verification_notice\")\n    ]\n\n    lines = [\n        \"\
+          # LexAudit Public Records Reconciliation Report\",\n        \"\",\n    \
+          \    \"Structural validation passed. \"\n        \"Independent human verification\
+          \ remains required.\"\n    ]\n\n    for title, key in sections:\n      \
+          \  lines.extend(render_section(title, data[key]))\n\n    lines.extend([\"\
+          \", \"END OF LEXAUDIT REPORT\"])\n\n    return \"\\n\".join(lines)\n\n\n\
+          def main(data: dict) -> dict:\n    errors = []\n\n    if isinstance(data,\
+          \ str):\n        try:\n            data = json.loads(data)\n        except\
+          \ (ValueError, TypeError):\n            errors.append(\"Input is not valid\
+          \ JSON.\")\n            data = {}\n\n    if not isinstance(data, dict):\n\
+          \        errors.append(\"Input is not a JSON object.\")\n        data =\
+          \ {}\n\n    missing_fields = [\n        key for key in SCHEMA if key not\
+          \ in data\n    ]\n\n    fields_found = sum(\n        key in data for key\
+          \ in SCHEMA\n    )\n\n    marker_present = int(\n        data.get(\"completion_marker\"\
+          ) == MARKER\n    )\n\n    validate(data, SCHEMA, \"report\", errors)\n\n\
+          \    if not errors:\n        validate_consistency(data, errors)\n\n    passed\
+          \ = not errors\n\n    return {\n        \"validation_status\": \"PASS\"\
+          \ if passed else \"FAIL\",\n        \"validation_message\": (\n        \
+          \    \"JSON structure and selected consistency \"\n            \"checks\
+          \ passed. Human verification remains required.\"\n            if passed\n\
+          \            else \"Validation failed: \" + \" | \".join(errors)\n     \
+          \   ),\n        \"fields_found\": fields_found,\n        \"fields_required\"\
+          : len(SCHEMA),\n        \"marker_present\": marker_present,\n        \"\
+          missing_fields\": \"; \".join(missing_fields),\n        \"validated_report\"\
+          : (\n            generate_report(data) if passed else \"\"\n        ),\n\
+          \        \"validated_json\": (\n            json.dumps(data, ensure_ascii=False,\
+          \ indent=2)\n            if passed else \"\"\n        )\n    }"
+        code_language: python3
+        desc: Programmatically validates structured JSON outputs, required fields,
+          data types, classification values, evidence references, and financial calculations.
+          Generates a human-readable report from validated structured data and prevents
+          structurally invalid outputs from being released.
+        outputs:
+          fields_found:
+            children: null
+            type: number
+          fields_required:
+            children: null
+            type: number
+          marker_present:
+            children: null
+            type: number
+          missing_fields:
+            children: null
+            type: string
+          validated_json:
+            children: null
+            type: string
+          validated_report:
+            children: null
+            type: string
+          validation_message:
+            children: null
+            type: string
+          validation_status:
+            children: null
+            type: string
+        selected: false
+        title: Automated Output Validator
+        type: code
+        variables:
+        - value_selector:
+          - '1795974276104'
+          - structured_output
+          value_type: object
+          variable: data
+      height: 208
+      id: '1795927978591'
+      position:
+        x: 1589.89177852349
+        y: 282
+      positionAbsolute:
+        x: 1589.89177852349
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        cases:
+        - case_id: 'true'
+          conditions:
+          - comparison_operator: is
+            id: 3980ce2a-1df9-4ddd-bc13-45e8db73b64c
+            value: PASS
+            varType: string
+            variable_selector:
+            - '1795927978591'
+            - validation_status
+          logical_operator: and
+        desc: Routes AI-generated reports based on the results of automated structural
+          validation.
+        selected: false
+        title: Validation Decision
+        type: if-else
+      height: 208
+      id: '1795928388437'
+      position:
+        x: 1888
+        y: 282
+      positionAbsolute:
+        x: 1888
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        desc: Returns a diagnostic warning when the report fails automated structural
+          validation.
+        outputs:
+        - value_selector:
+          - '1795927978591'
+          - validation_message
+          value_type: string
+          variable: validation_warning
+        selected: false
+        title: Validation Warning
+        type: end
+      height: 148
+      id: '1795928667818'
+      position:
+        x: 2188
+        y: 469
+      positionAbsolute:
+        x: 2188
+        y: 469
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "def main() -> dict:\n    return {\n        \"structured_output\": {\n\
+          \            \"matter_information\": {\n                \"matter_id\": \"\
+          V1.3-FAIL-INTEGRATION-001\",\n                \"agency\": \"Synthetic Test\
+          \ Agency\",\n                \"request_date\": \"2026-09-01\",\n       \
+          \         \"response_date\": \"2026-10-20\"\n            },\n          \
+          \  \"completion_marker\": \"END_OF_LEXAUDIT_REPORT\"\n        }\n    }\n"
+        code_language: python3
+        desc: Injects deliberately defective synthetic JSON to evaluate downstream
+          validation, conditional routing, and report suppression without invoking
+          the LLM.
+        outputs:
+          structured_output:
+            children: null
+            type: object
+        selected: false
+        title: Synthetic JSON Injector
+        type: code
+        variables: []
+      height: 144
+      id: '1795974276104'
+      position:
+        x: 986
+        y: 282
+      positionAbsolute:
+        x: 986
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    viewport:
+      x: -824.5445676274944
+      y: 46.46851441241685
+      zoom: 0.5286031042128603
+  rag_pipeline_variables: []
