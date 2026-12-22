@@ -53,3 +53,7 @@ Use a compatible Dify deployment with the OpenAI provider configured and access 
 One synthetic development matter is not an independent benchmark. Excerpt matching uses normalized text across the entire production, not independently verified document boundaries. Inventory references and selected consistency checks do not establish logical entailment, legal accuracy or full coverage. Manual excerpt repair is not automated. The application has not been validated for confidential client records, large productions or scanned documents. Human verification is required; review privacy, data retention and access controls before using real records. All benchmark documents are fictional.
 
 No license has been selected yet; do not assume permission to redistribute or reuse this code beyond applicable rights.
+
+V1.5 — Multi-Document Reconciliation (Experimental)
+
+Expanded the workflow to accept multiple records requests and production attachments, incorporating document organization and input validation to support more complex public records matters. OCR integration is under development.
